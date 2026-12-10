@@ -1,0 +1,2943 @@
+{
+  "is_demo_data": true,
+  "clinic_info": {
+    "name": "عيادات الأمل التخصصية - نسخة تجريبية",
+    "address": "الإسكندرية - سيدي جابر (بيانات تجريبية)",
+    "working_hours": "السبت إلى الخميس من 10:00 صباحاً إلى 10:00 مساءً",
+    "cancellation_policy": "يمكن إلغاء أو تعديل الموعد قبل الميعاد بـ 4 ساعات على الأقل.",
+    "faqs": [
+      {
+        "question": "إيه الأوراق المطلوبة عند الكشف؟",
+        "answer": "بطاقة الرقم القومي أو شهادة الميلاد، وأي تحاليل أو أشعة سابقة إن وُجدت."
+      },
+      {
+        "question": "هل في تحضيرات معينة قبل كشف الباطنة أو التحاليل؟",
+        "answer": "لو في تحاليل سكر أو صيام يُفضل الصيام من 8 إلى 12 ساعة، أما الكشف العام فلا يحتاج تحضير مسبق."
+      },
+      {
+        "question": "إزاي أعدل أو ألغي حجز؟",
+        "answer": "تقدر تلغي الحجز من شاشة مواعيدي قبل الموعد بـ 4 ساعات على الأقل، ولتغيير الميعاد الغي الحجز واحجز ميعاد جديد."
+      }
+    ],
+    "closed_days": [
+      "الجمعة"
+    ]
+  },
+  "doctors": [
+    {
+      "id": "w1",
+      "name": "د. أحمد سمير",
+      "name_en": "Dr. Ahmed Samir",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 400,
+      "currency": "EGP",
+      "location": "الإسكندرية - سموحة",
+      "location_en": "Alexandria - Smouha",
+      "daily_times": [
+        "10:30 AM",
+        "01:00 PM"
+      ]
+    },
+    {
+      "id": "w2",
+      "name": "د. محمود حسن",
+      "name_en": "Dr. Mahmoud Hassan",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 450,
+      "currency": "EGP",
+      "location": "الإسكندرية - جليم",
+      "location_en": "Alexandria - Gleem",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "w3",
+      "name": "د. مجدي عبد الرحمن",
+      "name_en": "Dr. Magdy Abd El-Rahman",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 500,
+      "currency": "EGP",
+      "location": "القاهرة - مدينة نصر",
+      "location_en": "Cairo - Nasr City",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "w4",
+      "name": "د. سارة منصور",
+      "name_en": "Dr. Sara Mansour",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "الإسكندرية - رشدي",
+      "location_en": "Alexandria - Roushdy",
+      "daily_times": [
+        "11:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "w5",
+      "name": "د. ندى الجندي",
+      "name_en": "Dr. Nada El-Gendy",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 380,
+      "currency": "EGP",
+      "location": "الجيزة - الدقي",
+      "location_en": "Giza - Dokki",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "w6",
+      "name": "د. رانيا الشاذلي",
+      "name_en": "Dr. Rania El-Shazly",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "المنصورة - توريل",
+      "location_en": "Mansoura - Toriel",
+      "daily_times": [
+        "10:00 AM",
+        "02:00 PM"
+      ]
+    },
+    {
+      "id": "w7",
+      "name": "د. كريم الشافعي",
+      "name_en": "Dr. Karim El-Shafei",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 400,
+      "currency": "EGP",
+      "location": "الإسكندرية - لوران",
+      "location_en": "Alexandria - Louran",
+      "daily_times": [
+        "12:30 PM",
+        "04:30 PM"
+      ]
+    },
+    {
+      "id": "w8",
+      "name": "د. طارق عمار",
+      "name_en": "Dr. Tarek Ammar",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "الإسكندرية - محطة الرمل",
+      "location_en": "Alexandria - Raml Station",
+      "daily_times": [
+        "11:00 AM",
+        "03:30 PM"
+      ]
+    },
+    {
+      "id": "w9",
+      "name": "د. حسام زكي",
+      "name_en": "Dr. Hossam Zaki",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 280,
+      "currency": "EGP",
+      "location": "برج العرب - الحي الأول",
+      "location_en": "Borg El Arab - 1st District",
+      "daily_times": [
+        "02:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "w10",
+      "name": "د. هاني عبد الفتاح",
+      "name_en": "Dr. Hany Abd El-Fattah",
+      "specialty": "الباطنة",
+      "specialty_en": "Internal Medicine",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "القاهرة - المعادي",
+      "location_en": "Cairo - Maadi",
+      "daily_times": [
+        "10:30 AM",
+        "01:30 PM"
+      ]
+    },
+    {
+      "id": "w11",
+      "name": "د. سامح البنا",
+      "name_en": "Dr. Sameh El-Banna",
+      "specialty": "الباطنة",
+      "specialty_en": "Internal Medicine",
+      "consultation_fee": 250,
+      "currency": "EGP",
+      "location": "الجيزة - المهندسين",
+      "location_en": "Giza - Mohandessin",
+      "daily_times": [
+        "12:00 PM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "w12",
+      "name": "د. نيفين توفيق",
+      "name_en": "Dr. Nevine Tawfik",
+      "specialty": "الباطنة",
+      "specialty_en": "Internal Medicine",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "الإسكندرية - سموحة",
+      "location_en": "Alexandria - Smouha",
+      "daily_times": [
+        "03:00 PM",
+        "07:00 PM"
+      ]
+    },
+    {
+      "id": "w13",
+      "name": "د. إيمان السعيد",
+      "name_en": "Dr. Eman El-Saeed",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "الإسكندرية - سموحة",
+      "location_en": "Alexandria - Smouha",
+      "daily_times": [
+        "10:00 AM",
+        "02:00 PM"
+      ]
+    },
+    {
+      "id": "w14",
+      "name": "د. محمد صبري",
+      "name_en": "Dr. Mohamed Sabry",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 250,
+      "currency": "EGP",
+      "location": "المنصورة - حي الجامعة",
+      "location_en": "Mansoura - University District",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "w15",
+      "name": "د. دينا عاطف",
+      "name_en": "Dr. Dina Atef",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "برج العرب - الحي الثاني",
+      "location_en": "Borg El Arab - 2nd District",
+      "daily_times": [
+        "11:30 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "w16",
+      "name": "د. عمر الديب",
+      "name_en": "Dr. Omar El-Deeb",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 250,
+      "currency": "EGP",
+      "location": "الإسكندرية - ستانلي",
+      "location_en": "Alexandria - Stanley",
+      "daily_times": [
+        "10:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "w17",
+      "name": "د. نورهان فريد",
+      "name_en": "Dr. Nourhan Farid",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "القاهرة - مصر الجديدة",
+      "location_en": "Cairo - Heliopolis",
+      "daily_times": [
+        "12:00 PM",
+        "05:30 PM"
+      ]
+    },
+    {
+      "id": "w18",
+      "name": "د. يوسف النجار",
+      "name_en": "Dr. Youssef El-Naggar",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 200,
+      "currency": "EGP",
+      "location": "الإسكندرية - المندرة",
+      "location_en": "Alexandria - Mandara",
+      "daily_times": [
+        "02:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "w19",
+      "name": "د. شريف راضي",
+      "name_en": "Dr. Sherif Rady",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "الإسكندرية - رشدي",
+      "location_en": "Alexandria - Roushdy",
+      "daily_times": [
+        "11:00 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "w20",
+      "name": "د. خالد المنياوي",
+      "name_en": "Dr. Khaled El-Meniawy",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "الجيزة - الهرم",
+      "location_en": "Giza - Haram",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "w21",
+      "name": "د. هبة الله صالح",
+      "name_en": "Dr. Hebatallah Saleh",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 380,
+      "currency": "EGP",
+      "location": "المنصورة - المشاية",
+      "location_en": "Mansoura - El Mashaya",
+      "daily_times": [
+        "12:30 PM",
+        "04:30 PM"
+      ]
+    },
+    {
+      "id": "w22",
+      "name": "د. ياسمين كمال",
+      "name_en": "Dr. Yasmine Kamal",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 400,
+      "currency": "EGP",
+      "location": "برج العرب - الحي الثالث",
+      "location_en": "Borg El Arab - 3rd District",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "w23",
+      "name": "د. منى عبد العزيز",
+      "name_en": "Dr. Mona Abd El-Aziz",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "الإسكندرية - سموحة",
+      "location_en": "Alexandria - Smouha",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "w24",
+      "name": "د. أميرة شوقي",
+      "name_en": "Dr. Amira Shawky",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "القاهرة - وسط البلد",
+      "location_en": "Cairo - Downtown",
+      "daily_times": [
+        "03:00 PM",
+        "07:00 PM"
+      ]
+    },
+    {
+      "id": "w25",
+      "name": "د. حازم فؤاد",
+      "name_en": "Dr. Hazem Fouad",
+      "specialty": "الأنف والأذن والحنجرة",
+      "specialty_en": "ENT",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "الجيزة - فيصل",
+      "location_en": "Giza - Faisal",
+      "daily_times": [
+        "11:00 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "w26",
+      "name": "د. تامر غانم",
+      "name_en": "Dr. Tamer Ghanem",
+      "specialty": "الأنف والأذن والحنجرة",
+      "specialty_en": "ENT",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "المنصورة - طلخا",
+      "location_en": "Mansoura - Talkha",
+      "daily_times": [
+        "01:30 PM",
+        "05:30 PM"
+      ]
+    },
+    {
+      "id": "w27",
+      "name": "د. سالي حلمي",
+      "name_en": "Dr. Sally Helmy",
+      "specialty": "الأنف والأذن والحنجرة",
+      "specialty_en": "ENT",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "الإسكندرية - كفر عبده",
+      "location_en": "Alexandria - Kafr Abdo",
+      "daily_times": [
+        "12:00 PM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "w28",
+      "name": "د. عمرو عبد السلام",
+      "name_en": "Dr. Amr Abd El-Salam",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 450,
+      "currency": "EGP",
+      "location": "برج العرب - الحي الرابع",
+      "location_en": "Borg El Arab - 4th District",
+      "daily_times": [
+        "11:30 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "w29",
+      "name": "د. أشرف بدران",
+      "name_en": "Dr. Ashraf Badran",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 500,
+      "currency": "EGP",
+      "location": "القاهرة - التجمع الخامس",
+      "location_en": "Cairo - Fifth Settlement",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "w30",
+      "name": "د. لمياء نصر",
+      "name_en": "Dr. Lamia Nasr",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 420,
+      "currency": "EGP",
+      "location": "الجيزة - 6 أكتوبر",
+      "location_en": "Giza - 6th of October",
+      "daily_times": [
+        "02:30 PM",
+        "06:30 PM"
+      ]
+    },
+    {
+      "id": "w31",
+      "name": "د. وليد سليمان",
+      "name_en": "Dr. Walid Soliman",
+      "specialty": "المسالك البولية",
+      "specialty_en": "Urology",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "الإسكندرية - لوران",
+      "location_en": "Alexandria - Louran",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "w32",
+      "name": "د. أيمن الجوهري",
+      "name_en": "Dr. Ayman El-Gohary",
+      "specialty": "المسالك البولية",
+      "specialty_en": "Urology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "المنصورة - سندوب",
+      "location_en": "Mansoura - Sandoub",
+      "daily_times": [
+        "12:30 PM",
+        "04:30 PM"
+      ]
+    },
+    {
+      "id": "w33",
+      "name": "د. باسل خوري",
+      "name_en": "Dr. Bassel Khoury",
+      "specialty": "المسالك البولية",
+      "specialty_en": "Urology",
+      "consultation_fee": 380,
+      "currency": "EGP",
+      "location": "برج العرب - الحي الخامس",
+      "location_en": "Borg El Arab - 5th District",
+      "daily_times": [
+        "03:00 PM",
+        "07:00 PM"
+      ]
+    },
+    {
+      "id": "w34",
+      "name": "د. مريم رشاد",
+      "name_en": "Dr. Mariam Rashad",
+      "specialty": "التغذية العلاجية",
+      "specialty_en": "Clinical Nutrition",
+      "consultation_fee": 280,
+      "currency": "EGP",
+      "location": "القاهرة - شبرا",
+      "location_en": "Cairo - Shubra",
+      "daily_times": [
+        "11:00 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "w35",
+      "name": "د. شادي ممدوح",
+      "name_en": "Dr. Shady Mamdouh",
+      "specialty": "التغذية العلاجية",
+      "specialty_en": "Clinical Nutrition",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "الإسكندرية - سموحة",
+      "location_en": "Alexandria - Smouha",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "w36",
+      "name": "د. فرحة نبيل",
+      "name_en": "Dr. Farha Nabil",
+      "specialty": "التغذية العلاجية",
+      "specialty_en": "Clinical Nutrition",
+      "consultation_fee": 250,
+      "currency": "EGP",
+      "location": "الجيزة - العجوزة",
+      "location_en": "Giza - Agouza",
+      "daily_times": [
+        "02:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "w37",
+      "name": "د. مصطفى الوكيل",
+      "name_en": "Dr. Mostafa El-Wakeel",
+      "specialty": "الصدر والجهاز التنفسي",
+      "specialty_en": "Pulmonology",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "المنصورة - جديلة",
+      "location_en": "Mansoura - Gedila",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "w38",
+      "name": "د. علاء الدين فاروق",
+      "name_en": "Dr. Alaa El-Din Farouk",
+      "specialty": "الصدر والجهاز التنفسي",
+      "specialty_en": "Pulmonology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "القاهرة - الزمالك",
+      "location_en": "Cairo - Zamalek",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "w39",
+      "name": "د. غادة شكري",
+      "name_en": "Dr. Ghada Shoukry",
+      "specialty": "الصدر والجهاز التنفسي",
+      "specialty_en": "Pulmonology",
+      "consultation_fee": 380,
+      "currency": "EGP",
+      "location": "الإسكندرية - سموحة",
+      "location_en": "Alexandria - Smouha",
+      "daily_times": [
+        "03:00 PM",
+        "07:00 PM"
+      ]
+    },
+    {
+      "id": "w40",
+      "name": "د. رامي عزت",
+      "name_en": "Dr. Ramy Ezzat",
+      "specialty": "النفسية والعصبية",
+      "specialty_en": "Psychiatry",
+      "consultation_fee": 450,
+      "currency": "EGP",
+      "location": "الجيزة - الشيخ زايد",
+      "location_en": "Giza - Sheikh Zayed",
+      "daily_times": [
+        "12:00 PM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "w41",
+      "name": "د. سلمى حافظ",
+      "name_en": "Dr. Salma Hafez",
+      "specialty": "النفسية والعصبية",
+      "specialty_en": "Psychiatry",
+      "consultation_fee": 400,
+      "currency": "EGP",
+      "location": "المنصورة - شارع الجمهورية",
+      "location_en": "Mansoura - El Gomhoreya St",
+      "daily_times": [
+        "02:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "w42",
+      "name": "د. إيهاب توفيق",
+      "name_en": "Dr. Ehab Tawfik",
+      "specialty": "النفسية والعصبية",
+      "specialty_en": "Psychiatry",
+      "consultation_fee": 500,
+      "currency": "EGP",
+      "location": "القاهرة - المقطم",
+      "location_en": "Cairo - Mokattam",
+      "daily_times": [
+        "04:00 PM",
+        "08:00 PM"
+      ]
+    },
+    {
+      "id": "w43",
+      "name": "د. وائل الجمال",
+      "name_en": "Dr. Wael El-Gamal",
+      "specialty": "الجراحة العامة",
+      "specialty_en": "General Surgery",
+      "consultation_fee": 400,
+      "currency": "EGP",
+      "location": "الإسكندرية - سموحة",
+      "location_en": "Alexandria - Smouha",
+      "daily_times": [
+        "10:30 AM",
+        "02:00 PM"
+      ]
+    },
+    {
+      "id": "w44",
+      "name": "د. حسام الدين طه",
+      "name_en": "Dr. Hossam El-Din Taha",
+      "specialty": "الجراحة العامة",
+      "specialty_en": "General Surgery",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "الجيزة - إمبابة",
+      "location_en": "Giza - Imbaba",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "w45",
+      "name": "د. ماجد صليب",
+      "name_en": "Dr. Maged Salib",
+      "specialty": "الجراحة العامة",
+      "specialty_en": "General Surgery",
+      "consultation_fee": 420,
+      "currency": "EGP",
+      "location": "القاهرة - حلوان",
+      "location_en": "Cairo - Helwan",
+      "daily_times": [
+        "03:00 PM",
+        "06:30 PM"
+      ]
+    },
+    {
+      "id": "w46",
+      "name": "د. نهال الشربيني",
+      "name_en": "Dr. Nihal El-Sherbiny",
+      "specialty": "العلاج الطبيعي",
+      "specialty_en": "Physical Therapy",
+      "consultation_fee": 250,
+      "currency": "EGP",
+      "location": "القاهرة - العباسية",
+      "location_en": "Cairo - Abbassia",
+      "daily_times": [
+        "10:00 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "w47",
+      "name": "د. زياد المنصور",
+      "name_en": "Dr. Ziad El-Mansour",
+      "specialty": "العلاج الطبيعي",
+      "specialty_en": "Physical Therapy",
+      "consultation_fee": 220,
+      "currency": "EGP",
+      "location": "القاهرة - الرحاب",
+      "location_en": "Cairo - El Rehab",
+      "daily_times": [
+        "12:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "w48",
+      "name": "د. بسنت فوزي",
+      "name_en": "Dr. Basant Fawzy",
+      "specialty": "العلاج الطبيعي",
+      "specialty_en": "Physical Therapy",
+      "consultation_fee": 200,
+      "currency": "EGP",
+      "location": "القاهرة - عين شمس",
+      "location_en": "Cairo - Ain Shams",
+      "daily_times": [
+        "02:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "doc_1",
+      "name": "د. أحمد محمود",
+      "name_en": "Dr. Ahmed Mahmoud",
+      "specialty": "الباطنة",
+      "specialty_en": "Internal Medicine",
+      "consultation_fee": 250,
+      "currency": "EGP",
+      "location": "الإسكندرية - سيدي جابر",
+      "location_en": "Alexandria - Sidi Gaber",
+      "daily_times": [
+        "10:30 AM",
+        "12:00 PM",
+        "02:00 PM",
+        "11:00 AM",
+        "04:00 PM"
+      ],
+      "available_slots": [
+        {
+          "slot_id": "s_101",
+          "day": "الثلاثاء",
+          "date": "2026-12-08",
+          "time": "10:30 AM",
+          "status": "available"
+        },
+        {
+          "slot_id": "s_102",
+          "day": "الثلاثاء",
+          "date": "2026-12-08",
+          "time": "12:00 PM",
+          "status": "available"
+        },
+        {
+          "slot_id": "s_103",
+          "day": "الثلاثاء",
+          "date": "2026-12-08",
+          "time": "02:00 PM",
+          "status": "booked"
+        },
+        {
+          "slot_id": "s_104",
+          "day": "الأربعاء",
+          "date": "2026-12-09",
+          "time": "11:00 AM",
+          "status": "available"
+        },
+        {
+          "slot_id": "s_105",
+          "day": "الخميس",
+          "date": "2026-12-10",
+          "time": "04:00 PM",
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "id": "doc_2",
+      "name": "د. سارة حسن",
+      "name_en": "Dr. Sara Hassan",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 200,
+      "currency": "EGP",
+      "location": "الإسكندرية - سيدي جابر",
+      "location_en": "Alexandria - Sidi Gaber",
+      "daily_times": [
+        "01:00 PM",
+        "03:30 PM",
+        "05:00 PM"
+      ],
+      "available_slots": [
+        {
+          "slot_id": "s_201",
+          "day": "الثلاثاء",
+          "date": "2026-12-08",
+          "time": "01:00 PM",
+          "status": "available"
+        },
+        {
+          "slot_id": "s_202",
+          "day": "الثلاثاء",
+          "date": "2026-12-08",
+          "time": "03:30 PM",
+          "status": "booked"
+        },
+        {
+          "slot_id": "s_203",
+          "day": "الأربعاء",
+          "date": "2026-12-09",
+          "time": "05:00 PM",
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "id": "doc_3",
+      "name": "د. كريم عادل",
+      "name_en": "Dr. Karim Adel",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "الإسكندرية - سيدي جابر",
+      "location_en": "Alexandria - Sidi Gaber",
+      "daily_times": [
+        "12:30 PM",
+        "02:00 PM"
+      ],
+      "available_slots": [
+        {
+          "slot_id": "s_301",
+          "day": "الأربعاء",
+          "date": "2026-12-09",
+          "time": "12:30 PM",
+          "status": "available"
+        },
+        {
+          "slot_id": "s_302",
+          "day": "الخميس",
+          "date": "2026-12-10",
+          "time": "02:00 PM",
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "id": "g9_1",
+      "name": "د. أحمد عبد الله",
+      "name_en": "Dr. Ahmed Abdallah",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 400,
+      "currency": "EGP",
+      "location": "القليوبية - بنها",
+      "location_en": "Qalyubia - Banha",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g9_2",
+      "name": "د. سارة النحاس",
+      "name_en": "Dr. Sara El-Nahhas",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 220,
+      "currency": "EGP",
+      "location": "القليوبية - بنها",
+      "location_en": "Qalyubia - Banha",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g9_3",
+      "name": "د. محمد زيدان",
+      "name_en": "Dr. Mohamed Zidane",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "القليوبية - بنها",
+      "location_en": "Qalyubia - Banha",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g9_4",
+      "name": "د. منى حسين",
+      "name_en": "Dr. Mona Hussein",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 450,
+      "currency": "EGP",
+      "location": "القليوبية - بنها",
+      "location_en": "Qalyubia - Banha",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g9_5",
+      "name": "د. محمود رضوان",
+      "name_en": "Dr. Mahmoud Radwan",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "القليوبية - بنها",
+      "location_en": "Qalyubia - Banha",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g10_1",
+      "name": "د. هالة الباز",
+      "name_en": "Dr. Hala El-Baz",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 240,
+      "currency": "EGP",
+      "location": "بورسعيد - حي الشرق",
+      "location_en": "Port Said - Al Sharq District",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g10_2",
+      "name": "د. مصطفى الشريف",
+      "name_en": "Dr. Mostafa El-Sherif",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "بورسعيد - حي الشرق",
+      "location_en": "Port Said - Al Sharq District",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g10_3",
+      "name": "د. نادية الفقي",
+      "name_en": "Dr. Nadia El-Fiky",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 470,
+      "currency": "EGP",
+      "location": "بورسعيد - حي الشرق",
+      "location_en": "Port Said - Al Sharq District",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g10_4",
+      "name": "د. عمر جاد",
+      "name_en": "Dr. Omar Gad",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "بورسعيد - حي الشرق",
+      "location_en": "Port Said - Al Sharq District",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g10_5",
+      "name": "د. رشا منصور",
+      "name_en": "Dr. Rasha Mansour",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 270,
+      "currency": "EGP",
+      "location": "بورسعيد - حي الشرق",
+      "location_en": "Port Said - Al Sharq District",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g11_1",
+      "name": "د. خالد شحاتة",
+      "name_en": "Dr. Khaled Shehata",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "السويس - حي الأربعين",
+      "location_en": "Suez - Al Arbaeen District",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g11_2",
+      "name": "د. داليا عوض",
+      "name_en": "Dr. Dalia Awad",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 490,
+      "currency": "EGP",
+      "location": "السويس - حي الأربعين",
+      "location_en": "Suez - Al Arbaeen District",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g11_3",
+      "name": "د. ياسر فاروق",
+      "name_en": "Dr. Yasser Farouk",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 360,
+      "currency": "EGP",
+      "location": "السويس - حي الأربعين",
+      "location_en": "Suez - Al Arbaeen District",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g11_4",
+      "name": "د. ليلى عيسى",
+      "name_en": "Dr. Laila Eissa",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 290,
+      "currency": "EGP",
+      "location": "السويس - حي الأربعين",
+      "location_en": "Suez - Al Arbaeen District",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g11_5",
+      "name": "د. أميرة مرسي",
+      "name_en": "Dr. Amira Morsy",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 390,
+      "currency": "EGP",
+      "location": "السويس - حي الأربعين",
+      "location_en": "Suez - Al Arbaeen District",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g12_1",
+      "name": "د. سلوى الجندي",
+      "name_en": "Dr. Salwa El-Gendy",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 450,
+      "currency": "EGP",
+      "location": "الدقهلية - ميت غمر",
+      "location_en": "Dakahlia - Mit Ghamr",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g12_2",
+      "name": "د. طارق بكر",
+      "name_en": "Dr. Tarek Bakr",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "الدقهلية - ميت غمر",
+      "location_en": "Dakahlia - Mit Ghamr",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g12_3",
+      "name": "د. هبة الحداد",
+      "name_en": "Dr. Heba El-Haddad",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 250,
+      "currency": "EGP",
+      "location": "الدقهلية - ميت غمر",
+      "location_en": "Dakahlia - Mit Ghamr",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g12_4",
+      "name": "د. نهى صالح",
+      "name_en": "Dr. Noha Saleh",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "الدقهلية - ميت غمر",
+      "location_en": "Dakahlia - Mit Ghamr",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g12_5",
+      "name": "د. إيمان سلامة",
+      "name_en": "Dr. Eman Salama",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "الدقهلية - ميت غمر",
+      "location_en": "Dakahlia - Mit Ghamr",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g13_1",
+      "name": "د. حسن حسين",
+      "name_en": "Dr. Hassan Hussein",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "الشرقية - الزقازيق",
+      "location_en": "Sharqia - Zagazig",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g13_2",
+      "name": "د. ريم رضوان",
+      "name_en": "Dr. Reem Radwan",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 270,
+      "currency": "EGP",
+      "location": "الشرقية - الزقازيق",
+      "location_en": "Sharqia - Zagazig",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g13_3",
+      "name": "د. دعاء الباز",
+      "name_en": "Dr. Doaa El-Baz",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 370,
+      "currency": "EGP",
+      "location": "الشرقية - الزقازيق",
+      "location_en": "Sharqia - Zagazig",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g13_4",
+      "name": "د. آلاء الشريف",
+      "name_en": "Dr. Alaa El-Sherif",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "الشرقية - الزقازيق",
+      "location_en": "Sharqia - Zagazig",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g13_5",
+      "name": "د. إبراهيم الفقي",
+      "name_en": "Dr. Ibrahim El-Fiky",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 420,
+      "currency": "EGP",
+      "location": "الشرقية - الزقازيق",
+      "location_en": "Sharqia - Zagazig",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g14_1",
+      "name": "د. سارة جاد",
+      "name_en": "Dr. Sara Gad",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 290,
+      "currency": "EGP",
+      "location": "الغربية - طنطا",
+      "location_en": "Gharbia - Tanta",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g14_2",
+      "name": "د. منى منصور",
+      "name_en": "Dr. Mona Mansour",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 390,
+      "currency": "EGP",
+      "location": "الغربية - طنطا",
+      "location_en": "Gharbia - Tanta",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g14_3",
+      "name": "د. هالة شحاتة",
+      "name_en": "Dr. Hala Shehata",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "الغربية - طنطا",
+      "location_en": "Gharbia - Tanta",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g14_4",
+      "name": "د. عادل عوض",
+      "name_en": "Dr. Adel Awad",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 440,
+      "currency": "EGP",
+      "location": "الغربية - طنطا",
+      "location_en": "Gharbia - Tanta",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g14_5",
+      "name": "د. نادية فاروق",
+      "name_en": "Dr. Nadia Farouk",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 260,
+      "currency": "EGP",
+      "location": "الغربية - طنطا",
+      "location_en": "Gharbia - Tanta",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g15_1",
+      "name": "د. رشا عيسى",
+      "name_en": "Dr. Rasha Eissa",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "المنوفية - شبين الكوم",
+      "location_en": "Monufia - Shebin El Kom",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g15_2",
+      "name": "د. داليا مرسي",
+      "name_en": "Dr. Dalia Morsy",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "المنوفية - شبين الكوم",
+      "location_en": "Monufia - Shebin El Kom",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g15_3",
+      "name": "د. سامي الجندي",
+      "name_en": "Dr. Sami El-Gendy",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 400,
+      "currency": "EGP",
+      "location": "المنوفية - شبين الكوم",
+      "location_en": "Monufia - Shebin El Kom",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g15_4",
+      "name": "د. ليلى بكر",
+      "name_en": "Dr. Laila Bakr",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 220,
+      "currency": "EGP",
+      "location": "المنوفية - شبين الكوم",
+      "location_en": "Monufia - Shebin El Kom",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g15_5",
+      "name": "د. هشام الحداد",
+      "name_en": "Dr. Hesham El-Haddad",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "المنوفية - شبين الكوم",
+      "location_en": "Monufia - Shebin El Kom",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g16_1",
+      "name": "د. أميرة صالح",
+      "name_en": "Dr. Amira Saleh",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "البحيرة - دمنهور",
+      "location_en": "Beheira - Damanhour",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g16_2",
+      "name": "د. كريم سلامة",
+      "name_en": "Dr. Karim Salama",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 420,
+      "currency": "EGP",
+      "location": "البحيرة - دمنهور",
+      "location_en": "Beheira - Damanhour",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g16_3",
+      "name": "د. سلوى عبد الله",
+      "name_en": "Dr. Salwa Abdallah",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 240,
+      "currency": "EGP",
+      "location": "البحيرة - دمنهور",
+      "location_en": "Beheira - Damanhour",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g16_4",
+      "name": "د. وائل النحاس",
+      "name_en": "Dr. Wael El-Nahhas",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "البحيرة - دمنهور",
+      "location_en": "Beheira - Damanhour",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g16_5",
+      "name": "د. هبة زيدان",
+      "name_en": "Dr. Heba Zidane",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 470,
+      "currency": "EGP",
+      "location": "البحيرة - دمنهور",
+      "location_en": "Beheira - Damanhour",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g17_1",
+      "name": "د. أحمد الشريف",
+      "name_en": "Dr. Ahmed El-Sherif",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 440,
+      "currency": "EGP",
+      "location": "كفر الشيخ - وسط المدينة",
+      "location_en": "Kafr El Sheikh - Downtown",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g17_2",
+      "name": "د. نهى الفقي",
+      "name_en": "Dr. Noha El-Fiky",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 260,
+      "currency": "EGP",
+      "location": "كفر الشيخ - وسط المدينة",
+      "location_en": "Kafr El Sheikh - Downtown",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g17_3",
+      "name": "د. محمد جاد",
+      "name_en": "Dr. Mohamed Gad",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "كفر الشيخ - وسط المدينة",
+      "location_en": "Kafr El Sheikh - Downtown",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g17_4",
+      "name": "د. إيمان منصور",
+      "name_en": "Dr. Eman Mansour",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 490,
+      "currency": "EGP",
+      "location": "كفر الشيخ - وسط المدينة",
+      "location_en": "Kafr El Sheikh - Downtown",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g17_5",
+      "name": "د. محمود شحاتة",
+      "name_en": "Dr. Mahmoud Shehata",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 360,
+      "currency": "EGP",
+      "location": "كفر الشيخ - وسط المدينة",
+      "location_en": "Kafr El Sheikh - Downtown",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g18_1",
+      "name": "د. ريم عوض",
+      "name_en": "Dr. Reem Awad",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 220,
+      "currency": "EGP",
+      "location": "دمياط - وسط المدينة",
+      "location_en": "Damietta - Downtown",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g18_2",
+      "name": "د. مصطفى فاروق",
+      "name_en": "Dr. Mostafa Farouk",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "دمياط - وسط المدينة",
+      "location_en": "Damietta - Downtown",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g18_3",
+      "name": "د. دعاء عيسى",
+      "name_en": "Dr. Doaa Eissa",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 450,
+      "currency": "EGP",
+      "location": "دمياط - وسط المدينة",
+      "location_en": "Damietta - Downtown",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g18_4",
+      "name": "د. عمر مرسي",
+      "name_en": "Dr. Omar Morsy",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "دمياط - وسط المدينة",
+      "location_en": "Damietta - Downtown",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g18_5",
+      "name": "د. آلاء الجندي",
+      "name_en": "Dr. Alaa El-Gendy",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 250,
+      "currency": "EGP",
+      "location": "دمياط - وسط المدينة",
+      "location_en": "Damietta - Downtown",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g19_1",
+      "name": "د. خالد بكر",
+      "name_en": "Dr. Khaled Bakr",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "الإسماعيلية - حي أول",
+      "location_en": "Ismailia - First District",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g19_2",
+      "name": "د. سارة الحداد",
+      "name_en": "Dr. Sara El-Haddad",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 470,
+      "currency": "EGP",
+      "location": "الإسماعيلية - حي أول",
+      "location_en": "Ismailia - First District",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g19_3",
+      "name": "د. ياسر صالح",
+      "name_en": "Dr. Yasser Saleh",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "الإسماعيلية - حي أول",
+      "location_en": "Ismailia - First District",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g19_4",
+      "name": "د. منى سلامة",
+      "name_en": "Dr. Mona Salama",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 270,
+      "currency": "EGP",
+      "location": "الإسماعيلية - حي أول",
+      "location_en": "Ismailia - First District",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g19_5",
+      "name": "د. هالة عبد الله",
+      "name_en": "Dr. Hala Abdallah",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 370,
+      "currency": "EGP",
+      "location": "الإسماعيلية - حي أول",
+      "location_en": "Ismailia - First District",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g20_1",
+      "name": "د. نادية النحاس",
+      "name_en": "Dr. Nadia El-Nahhas",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 490,
+      "currency": "EGP",
+      "location": "الفيوم - وسط المدينة",
+      "location_en": "Faiyum - Downtown",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g20_2",
+      "name": "د. طارق زيدان",
+      "name_en": "Dr. Tarek Zidane",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 360,
+      "currency": "EGP",
+      "location": "الفيوم - وسط المدينة",
+      "location_en": "Faiyum - Downtown",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g20_3",
+      "name": "د. رشا حسين",
+      "name_en": "Dr. Rasha Hussein",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 290,
+      "currency": "EGP",
+      "location": "الفيوم - وسط المدينة",
+      "location_en": "Faiyum - Downtown",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g20_4",
+      "name": "د. داليا رضوان",
+      "name_en": "Dr. Dalia Radwan",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 390,
+      "currency": "EGP",
+      "location": "الفيوم - وسط المدينة",
+      "location_en": "Faiyum - Downtown",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g20_5",
+      "name": "د. ليلى الباز",
+      "name_en": "Dr. Laila El-Baz",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "الفيوم - وسط المدينة",
+      "location_en": "Faiyum - Downtown",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g21_1",
+      "name": "د. حسن منصور",
+      "name_en": "Dr. Hassan Mansour",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "بني سويف - وسط المدينة",
+      "location_en": "Beni Suef - Downtown",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g21_2",
+      "name": "د. أميرة شحاتة",
+      "name_en": "Dr. Amira Shehata",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 250,
+      "currency": "EGP",
+      "location": "بني سويف - وسط المدينة",
+      "location_en": "Beni Suef - Downtown",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g21_3",
+      "name": "د. سلوى عوض",
+      "name_en": "Dr. Salwa Awad",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "بني سويف - وسط المدينة",
+      "location_en": "Beni Suef - Downtown",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g21_4",
+      "name": "د. هبة فاروق",
+      "name_en": "Dr. Heba Farouk",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "بني سويف - وسط المدينة",
+      "location_en": "Beni Suef - Downtown",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g21_5",
+      "name": "د. إبراهيم عيسى",
+      "name_en": "Dr. Ibrahim Eissa",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 400,
+      "currency": "EGP",
+      "location": "بني سويف - وسط المدينة",
+      "location_en": "Beni Suef - Downtown",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g22_1",
+      "name": "د. نهى مرسي",
+      "name_en": "Dr. Noha Morsy",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 270,
+      "currency": "EGP",
+      "location": "المنيا - وسط المدينة",
+      "location_en": "Minya - Downtown",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g22_2",
+      "name": "د. إيمان الجندي",
+      "name_en": "Dr. Eman El-Gendy",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 370,
+      "currency": "EGP",
+      "location": "المنيا - وسط المدينة",
+      "location_en": "Minya - Downtown",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g22_3",
+      "name": "د. ريم بكر",
+      "name_en": "Dr. Reem Bakr",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "المنيا - وسط المدينة",
+      "location_en": "Minya - Downtown",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g22_4",
+      "name": "د. عادل الحداد",
+      "name_en": "Dr. Adel El-Haddad",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 420,
+      "currency": "EGP",
+      "location": "المنيا - وسط المدينة",
+      "location_en": "Minya - Downtown",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g22_5",
+      "name": "د. دعاء صالح",
+      "name_en": "Dr. Doaa Saleh",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 240,
+      "currency": "EGP",
+      "location": "المنيا - وسط المدينة",
+      "location_en": "Minya - Downtown",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g23_1",
+      "name": "د. آلاء سلامة",
+      "name_en": "Dr. Alaa Salama",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 390,
+      "currency": "EGP",
+      "location": "أسيوط - وسط المدينة",
+      "location_en": "Asyut - Downtown",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g23_2",
+      "name": "د. سارة عبد الله",
+      "name_en": "Dr. Sara Abdallah",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "أسيوط - وسط المدينة",
+      "location_en": "Asyut - Downtown",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g23_3",
+      "name": "د. سامي النحاس",
+      "name_en": "Dr. Sami El-Nahhas",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 440,
+      "currency": "EGP",
+      "location": "أسيوط - وسط المدينة",
+      "location_en": "Asyut - Downtown",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g23_4",
+      "name": "د. منى زيدان",
+      "name_en": "Dr. Mona Zidane",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 260,
+      "currency": "EGP",
+      "location": "أسيوط - وسط المدينة",
+      "location_en": "Asyut - Downtown",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g23_5",
+      "name": "د. هشام حسين",
+      "name_en": "Dr. Hesham Hussein",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "أسيوط - وسط المدينة",
+      "location_en": "Asyut - Downtown",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g24_1",
+      "name": "د. هالة رضوان",
+      "name_en": "Dr. Hala Radwan",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "سوهاج - وسط المدينة",
+      "location_en": "Sohag - Downtown",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g24_2",
+      "name": "د. كريم الباز",
+      "name_en": "Dr. Karim El-Baz",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 400,
+      "currency": "EGP",
+      "location": "سوهاج - وسط المدينة",
+      "location_en": "Sohag - Downtown",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g24_3",
+      "name": "د. نادية الشريف",
+      "name_en": "Dr. Nadia El-Sherif",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 220,
+      "currency": "EGP",
+      "location": "سوهاج - وسط المدينة",
+      "location_en": "Sohag - Downtown",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g24_4",
+      "name": "د. وائل الفقي",
+      "name_en": "Dr. Wael El-Fiky",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "سوهاج - وسط المدينة",
+      "location_en": "Sohag - Downtown",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g24_5",
+      "name": "د. رشا جاد",
+      "name_en": "Dr. Rasha Gad",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 450,
+      "currency": "EGP",
+      "location": "سوهاج - وسط المدينة",
+      "location_en": "Sohag - Downtown",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g25_1",
+      "name": "د. أحمد فاروق",
+      "name_en": "Dr. Ahmed Farouk",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 420,
+      "currency": "EGP",
+      "location": "قنا - وسط المدينة",
+      "location_en": "Qena - Downtown",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g25_2",
+      "name": "د. داليا عيسى",
+      "name_en": "Dr. Dalia Eissa",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 240,
+      "currency": "EGP",
+      "location": "قنا - وسط المدينة",
+      "location_en": "Qena - Downtown",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g25_3",
+      "name": "د. محمد مرسي",
+      "name_en": "Dr. Mohamed Morsy",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "قنا - وسط المدينة",
+      "location_en": "Qena - Downtown",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g25_4",
+      "name": "د. ليلى الجندي",
+      "name_en": "Dr. Laila El-Gendy",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 470,
+      "currency": "EGP",
+      "location": "قنا - وسط المدينة",
+      "location_en": "Qena - Downtown",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g25_5",
+      "name": "د. محمود بكر",
+      "name_en": "Dr. Mahmoud Bakr",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "قنا - وسط المدينة",
+      "location_en": "Qena - Downtown",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g26_1",
+      "name": "د. أميرة الحداد",
+      "name_en": "Dr. Amira El-Haddad",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 260,
+      "currency": "EGP",
+      "location": "الأقصر - وسط المدينة",
+      "location_en": "Luxor - Downtown",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g26_2",
+      "name": "د. مصطفى صالح",
+      "name_en": "Dr. Mostafa Saleh",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "الأقصر - وسط المدينة",
+      "location_en": "Luxor - Downtown",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g26_3",
+      "name": "د. سلوى سلامة",
+      "name_en": "Dr. Salwa Salama",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 490,
+      "currency": "EGP",
+      "location": "الأقصر - وسط المدينة",
+      "location_en": "Luxor - Downtown",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g26_4",
+      "name": "د. عمر عبد الله",
+      "name_en": "Dr. Omar Abdallah",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 360,
+      "currency": "EGP",
+      "location": "الأقصر - وسط المدينة",
+      "location_en": "Luxor - Downtown",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g26_5",
+      "name": "د. هبة النحاس",
+      "name_en": "Dr. Heba El-Nahhas",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 290,
+      "currency": "EGP",
+      "location": "الأقصر - وسط المدينة",
+      "location_en": "Luxor - Downtown",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g27_1",
+      "name": "د. خالد زيدان",
+      "name_en": "Dr. Khaled Zidane",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "أسوان - الكورنيش",
+      "location_en": "Aswan - Corniche",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g27_2",
+      "name": "د. نهى حسين",
+      "name_en": "Dr. Noha Hussein",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 450,
+      "currency": "EGP",
+      "location": "أسوان - الكورنيش",
+      "location_en": "Aswan - Corniche",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g27_3",
+      "name": "د. ياسر رضوان",
+      "name_en": "Dr. Yasser Radwan",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "أسوان - الكورنيش",
+      "location_en": "Aswan - Corniche",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g27_4",
+      "name": "د. إيمان الباز",
+      "name_en": "Dr. Eman El-Baz",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 250,
+      "currency": "EGP",
+      "location": "أسوان - الكورنيش",
+      "location_en": "Aswan - Corniche",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g27_5",
+      "name": "د. ريم الشريف",
+      "name_en": "Dr. Reem El-Sherif",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "أسوان - الكورنيش",
+      "location_en": "Aswan - Corniche",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g28_1",
+      "name": "د. دعاء الفقي",
+      "name_en": "Dr. Doaa El-Fiky",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 470,
+      "currency": "EGP",
+      "location": "البحر الأحمر - الغردقة",
+      "location_en": "Red Sea - Hurghada",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g28_2",
+      "name": "د. طارق جاد",
+      "name_en": "Dr. Tarek Gad",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "البحر الأحمر - الغردقة",
+      "location_en": "Red Sea - Hurghada",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g28_3",
+      "name": "د. آلاء منصور",
+      "name_en": "Dr. Alaa Mansour",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 270,
+      "currency": "EGP",
+      "location": "البحر الأحمر - الغردقة",
+      "location_en": "Red Sea - Hurghada",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g28_4",
+      "name": "د. سارة شحاتة",
+      "name_en": "Dr. Sara Shehata",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 370,
+      "currency": "EGP",
+      "location": "البحر الأحمر - الغردقة",
+      "location_en": "Red Sea - Hurghada",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g28_5",
+      "name": "د. منى عوض",
+      "name_en": "Dr. Mona Awad",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "البحر الأحمر - الغردقة",
+      "location_en": "Red Sea - Hurghada",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g29_1",
+      "name": "د. حسن الجندي",
+      "name_en": "Dr. Hassan El-Gendy",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 360,
+      "currency": "EGP",
+      "location": "الوادي الجديد - الخارجة",
+      "location_en": "New Valley - Kharga",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g29_2",
+      "name": "د. هالة بكر",
+      "name_en": "Dr. Hala Bakr",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 290,
+      "currency": "EGP",
+      "location": "الوادي الجديد - الخارجة",
+      "location_en": "New Valley - Kharga",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g29_3",
+      "name": "د. نادية الحداد",
+      "name_en": "Dr. Nadia El-Haddad",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 390,
+      "currency": "EGP",
+      "location": "الوادي الجديد - الخارجة",
+      "location_en": "New Valley - Kharga",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g29_4",
+      "name": "د. رشا صالح",
+      "name_en": "Dr. Rasha Saleh",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "الوادي الجديد - الخارجة",
+      "location_en": "New Valley - Kharga",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g29_5",
+      "name": "د. إبراهيم سلامة",
+      "name_en": "Dr. Ibrahim Salama",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 440,
+      "currency": "EGP",
+      "location": "الوادي الجديد - الخارجة",
+      "location_en": "New Valley - Kharga",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g30_1",
+      "name": "د. داليا عبد الله",
+      "name_en": "Dr. Dalia Abdallah",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 250,
+      "currency": "EGP",
+      "location": "مطروح - مرسى مطروح",
+      "location_en": "Matrouh - Marsa Matrouh",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g30_2",
+      "name": "د. ليلى النحاس",
+      "name_en": "Dr. Laila El-Nahhas",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 350,
+      "currency": "EGP",
+      "location": "مطروح - مرسى مطروح",
+      "location_en": "Matrouh - Marsa Matrouh",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g30_3",
+      "name": "د. أميرة زيدان",
+      "name_en": "Dr. Amira Zidane",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "مطروح - مرسى مطروح",
+      "location_en": "Matrouh - Marsa Matrouh",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g30_4",
+      "name": "د. عادل حسين",
+      "name_en": "Dr. Adel Hussein",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 400,
+      "currency": "EGP",
+      "location": "مطروح - مرسى مطروح",
+      "location_en": "Matrouh - Marsa Matrouh",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g30_5",
+      "name": "د. سلوى رضوان",
+      "name_en": "Dr. Salwa Radwan",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 220,
+      "currency": "EGP",
+      "location": "مطروح - مرسى مطروح",
+      "location_en": "Matrouh - Marsa Matrouh",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g31_1",
+      "name": "د. هبة الباز",
+      "name_en": "Dr. Heba El-Baz",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 370,
+      "currency": "EGP",
+      "location": "شمال سيناء - العريش",
+      "location_en": "North Sinai - Arish",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g31_2",
+      "name": "د. نهى الشريف",
+      "name_en": "Dr. Noha El-Sherif",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "شمال سيناء - العريش",
+      "location_en": "North Sinai - Arish",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g31_3",
+      "name": "د. سامي الفقي",
+      "name_en": "Dr. Sami El-Fiky",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 420,
+      "currency": "EGP",
+      "location": "شمال سيناء - العريش",
+      "location_en": "North Sinai - Arish",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g31_4",
+      "name": "د. إيمان جاد",
+      "name_en": "Dr. Eman Gad",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 240,
+      "currency": "EGP",
+      "location": "شمال سيناء - العريش",
+      "location_en": "North Sinai - Arish",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g31_5",
+      "name": "د. هشام منصور",
+      "name_en": "Dr. Hesham Mansour",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 320,
+      "currency": "EGP",
+      "location": "شمال سيناء - العريش",
+      "location_en": "North Sinai - Arish",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g32_1",
+      "name": "د. ريم شحاتة",
+      "name_en": "Dr. Reem Shehata",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "جنوب سيناء - الطور",
+      "location_en": "South Sinai - El Tor",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g32_2",
+      "name": "د. كريم عوض",
+      "name_en": "Dr. Karim Awad",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 440,
+      "currency": "EGP",
+      "location": "جنوب سيناء - الطور",
+      "location_en": "South Sinai - El Tor",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g32_3",
+      "name": "د. دعاء فاروق",
+      "name_en": "Dr. Doaa Farouk",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 260,
+      "currency": "EGP",
+      "location": "جنوب سيناء - الطور",
+      "location_en": "South Sinai - El Tor",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g32_4",
+      "name": "د. وائل عيسى",
+      "name_en": "Dr. Wael Eissa",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 340,
+      "currency": "EGP",
+      "location": "جنوب سيناء - الطور",
+      "location_en": "South Sinai - El Tor",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g32_5",
+      "name": "د. آلاء مرسي",
+      "name_en": "Dr. Alaa Morsy",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 490,
+      "currency": "EGP",
+      "location": "جنوب سيناء - الطور",
+      "location_en": "South Sinai - El Tor",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g5_1",
+      "name": "د. هاني البنا",
+      "name_en": "Dr. Hany El-Banna",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 380,
+      "currency": "EGP",
+      "location": "كوم حمادة - وسط البلد",
+      "location_en": "Kom Hamada - Downtown",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g5_2",
+      "name": "د. غادة خليل",
+      "name_en": "Dr. Ghada Khalil",
+      "specialty": "الأسنان",
+      "specialty_en": "Dentistry",
+      "consultation_fee": 200,
+      "currency": "EGP",
+      "location": "كوم حمادة - وسط البلد",
+      "location_en": "Kom Hamada - Downtown",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g5_3",
+      "name": "د. رامي البحيري",
+      "name_en": "Dr. Ramy El-Beheiry",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 430,
+      "currency": "EGP",
+      "location": "كوم حمادة - وسط البلد",
+      "location_en": "Kom Hamada - Downtown",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g5_4",
+      "name": "د. نجلاء نصار",
+      "name_en": "Dr. Naglaa Nassar",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 230,
+      "currency": "EGP",
+      "location": "كوم حمادة - وسط البلد",
+      "location_en": "Kom Hamada - Downtown",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g6_1",
+      "name": "د. شريف الدسوقي",
+      "name_en": "Dr. Sherif El-Desouky",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 380,
+      "currency": "EGP",
+      "location": "النوباريه - الحي الأول",
+      "location_en": "Nubaria - 1st District",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g6_2",
+      "name": "د. شيماء شاهين",
+      "name_en": "Dr. Shaimaa Shaheen",
+      "specialty": "المخ والأعصاب",
+      "specialty_en": "Neurology",
+      "consultation_fee": 430,
+      "currency": "EGP",
+      "location": "النوباريه - الحي الأول",
+      "location_en": "Nubaria - 1st District",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g6_3",
+      "name": "د. أيمن العطار",
+      "name_en": "Dr. Ayman El-Attar",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 230,
+      "currency": "EGP",
+      "location": "النوباريه - الحي الأول",
+      "location_en": "Nubaria - 1st District",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g6_4",
+      "name": "د. مروة سعد",
+      "name_en": "Dr. Marwa Saad",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 280,
+      "currency": "EGP",
+      "location": "النوباريه - الحي الأول",
+      "location_en": "Nubaria - 1st District",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g7_1",
+      "name": "د. ماجد عامر",
+      "name_en": "Dr. Maged Amer",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 380,
+      "currency": "EGP",
+      "location": "مطوبس - وسط المدينة",
+      "location_en": "Motobas - Downtown",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g7_2",
+      "name": "د. أسماء غنيم",
+      "name_en": "Dr. Asmaa Ghoneim",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 280,
+      "currency": "EGP",
+      "location": "مطوبس - وسط المدينة",
+      "location_en": "Motobas - Downtown",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g7_3",
+      "name": "د. نبيل البنا",
+      "name_en": "Dr. Nabil El-Banna",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "مطوبس - وسط المدينة",
+      "location_en": "Motobas - Downtown",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g7_4",
+      "name": "د. فاطمة خليل",
+      "name_en": "Dr. Fatma Khalil",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 230,
+      "currency": "EGP",
+      "location": "مطوبس - وسط المدينة",
+      "location_en": "Motobas - Downtown",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g7_5",
+      "name": "د. سيد البحيري",
+      "name_en": "Dr. Sayed El-Beheiry",
+      "specialty": "الجلدية",
+      "specialty_en": "Dermatology",
+      "consultation_fee": 280,
+      "currency": "EGP",
+      "location": "مطوبس - وسط المدينة",
+      "location_en": "Motobas - Downtown",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    },
+    {
+      "id": "g8_1",
+      "name": "د. سمر نصار",
+      "name_en": "Dr. Samar Nassar",
+      "specialty": "القلب",
+      "specialty_en": "Cardiology",
+      "consultation_fee": 380,
+      "currency": "EGP",
+      "location": "العالمين - وسط المدينة",
+      "location_en": "El Alamein - Downtown",
+      "daily_times": [
+        "01:00 PM",
+        "05:00 PM"
+      ]
+    },
+    {
+      "id": "g8_2",
+      "name": "د. جمال الدسوقي",
+      "name_en": "Dr. Gamal El-Desouky",
+      "specialty": "العيون",
+      "specialty_en": "Ophthalmology",
+      "consultation_fee": 280,
+      "currency": "EGP",
+      "location": "العالمين - وسط المدينة",
+      "location_en": "El Alamein - Downtown",
+      "daily_times": [
+        "09:30 AM",
+        "03:00 PM"
+      ]
+    },
+    {
+      "id": "g8_3",
+      "name": "د. جيهان شاهين",
+      "name_en": "Dr. Gehan Shaheen",
+      "specialty": "العظام",
+      "specialty_en": "Orthopedics",
+      "consultation_fee": 300,
+      "currency": "EGP",
+      "location": "العالمين - وسط المدينة",
+      "location_en": "El Alamein - Downtown",
+      "daily_times": [
+        "10:30 AM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "id": "g8_4",
+      "name": "د. هاني العطار",
+      "name_en": "Dr. Hany El-Attar",
+      "specialty": "الأطفال",
+      "specialty_en": "Pediatrics",
+      "consultation_fee": 230,
+      "currency": "EGP",
+      "location": "العالمين - وسط المدينة",
+      "location_en": "El Alamein - Downtown",
+      "daily_times": [
+        "11:00 AM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "g8_5",
+      "name": "د. غادة سعد",
+      "name_en": "Dr. Ghada Saad",
+      "specialty": "النساء والتوليد",
+      "specialty_en": "Gynecology",
+      "consultation_fee": 330,
+      "currency": "EGP",
+      "location": "العالمين - وسط المدينة",
+      "location_en": "El Alamein - Downtown",
+      "daily_times": [
+        "12:00 PM",
+        "06:00 PM"
+      ]
+    }
+  ]
+}

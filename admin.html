@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a9396" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1e25" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="صحتك">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="/icons/icon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<title>صحتك | لوحة الأدمن</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7f9;--card:#fff;--tx:#0f2530;--mut:#5f7681;--pri:#0a8f92;--pri2:#064e5c;--soft:#e6f4f4;--red:#d63a46;--redsoft:#fdecee;--ok:#1d9a5b;--oksoft:#e5f6ed;--bd:#e3eaee;--sh:0 1px 2px #0f25300d,0 4px 16px #0f25300a}
+@media(prefers-color-scheme:dark){:root{--bg:#0a151a;--card:#11222a;--tx:#e8f2f5;--mut:#8fa9b3;--soft:#12363a;--redsoft:#3a1a1e;--oksoft:#123323;--bd:#1f363f;--sh:none}}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--tx);font-family:Cairo,Tahoma,"Segoe UI",sans-serif;line-height:1.6;font-size:15px}
+button,a,select,input,textarea{touch-action:manipulation}
+button,input,select,textarea{font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 14px;transition:.15s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 3px #0a8f9226}
+button{cursor:pointer;font-weight:600}button:hover{border-color:var(--pri);color:var(--pri)}
+.p{background:var(--pri);border-color:var(--pri);color:#fff!important}.p:hover{background:var(--pri2);border-color:var(--pri2)}
+.x{color:var(--red);border-color:#d63a4644;background:var(--redsoft)}.x:hover{color:#fff;background:var(--red);border-color:var(--red)}
+[hidden]{display:none!important}a{color:var(--pri);text-decoration:none}
+#login{max-width:380px;margin:12vh auto;background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:32px 28px;text-align:center;box-shadow:var(--sh)}
+#login h2{margin:0 0 4px}#login p{color:var(--mut);margin:0 0 20px;font-size:14px}
+#login input,#login button{width:100%;margin-bottom:12px;padding:11px 14px}
+#app{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+#app>*{min-width:0}
+header{background:var(--pri2);color:#fff;padding:22px 16px;display:flex;flex-direction:column;gap:16px;position:sticky;top:0;height:100vh}
+.hdr-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header b{font-size:19px;padding:0 4px;white-space:nowrap}header a{color:#fff}
+#tabs{display:flex;flex-direction:column;gap:4px;flex:1}
+#tabs button{background:transparent;border:0;color:#cfe6ea;text-align:start;padding:10px 14px;border-radius:10px;white-space:nowrap}
+#tabs button:hover{background:#ffffff14;color:#fff}#tabs button.on{background:#fff;color:var(--pri2);font-weight:700}
+.hdr-actions{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.hdr-actions button,.hdr-actions a{background:#ffffff14;border:0;color:#fff;text-align:start;padding:8px 14px;border-radius:10px;display:block;font-weight:600}
+.hdr-actions button:hover,.hdr-actions a:hover{background:#ffffff26;color:#fff}
+main{padding:28px 32px 48px;max-width:1300px;width:100%;min-width:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px 18px;box-shadow:var(--sh);color:var(--mut);font-weight:600}
+.card b{display:block;font-size:30px;font-weight:800;color:var(--tx);margin-top:4px}
+.tool{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}.tool input[type=search]{flex:1;min-width:200px}
+.wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;background:var(--card);border:1px solid var(--bd);border-radius:16px;box-shadow:var(--sh)}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:720px}
+th,td{padding:13px 14px;border-bottom:1px solid var(--bd);text-align:start;vertical-align:middle}
+th{color:var(--mut);font-weight:700;font-size:13px;background:var(--bg)}tr:last-child td{border-bottom:0}tbody tr:hover,tr:hover td{background:#0a8f920a}
+td small{color:var(--mut)}td button{padding:5px 12px;margin:2px;font-size:13px}tr.off td{opacity:.55}
+.tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:700;background:var(--oksoft);color:var(--ok)}
+.tag.no{background:var(--redsoft);color:var(--red)}
+dialog{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:18px;width:min(460px,92vw);padding:20px;max-height:88dvh;overflow-y:auto}
+dialog h3{margin-top:0;font-size:18px}dialog::backdrop{background:#0a151a99;backdrop-filter:blur(2px)}
+.dlg-act{display:flex;gap:8px;margin-top:14px}.dlg-act button{flex:1;min-height:42px}
+label{display:block;margin-bottom:12px;font-size:14px;color:var(--mut);font-weight:600}label input,label select,label textarea{display:block;width:100%;margin-top:4px;font-weight:400}
+.form{max-width:680px;color:var(--tx)}.form p{display:flex;flex-wrap:wrap;gap:8px}
+.form p span{border:1px solid var(--bd);border-radius:10px;padding:6px 10px;display:inline-flex;align-items:center;gap:6px}
+.form p span input{width:auto;margin:0}
+#msg{position:fixed;bottom:calc(22px + env(safe-area-inset-bottom,0px));inset-inline:0;margin:auto;width:max-content;max-width:92%;background:var(--tx);color:var(--card);padding:11px 20px;border-radius:12px;box-shadow:0 8px 24px #0004;font-weight:600;z-index:9999}
+h1.title{margin:0 0 16px;font-size:22px}
+
+/* ── الطوارئ ── */
+.tag.warn{background:#fff1d6;color:#a65f00}
+.badge{display:inline-block;min-width:20px;padding:0 6px;margin-inline-start:6px;border-radius:99px;background:var(--red);color:#fff;font-size:12px;font-weight:800;text-align:center;animation:pulse 1s infinite}
+@keyframes pulse{50%{transform:scale(1.25)}}
+#soundBar{position:fixed;inset-inline:0;top:0;z-index:9000;text-align:center;font-weight:800}
+#soundBar button{width:100%;border:0;border-radius:0;background:#b3121f;color:#fff;padding:12px;font-size:16px;animation:blink 1s infinite}
+#soundBar .ok{display:inline-flex;gap:8px;align-items:center;margin:8px;padding:4px 10px;border-radius:99px;background:var(--oksoft);color:var(--ok);font-size:13px;box-shadow:var(--sh)}
+#soundBar .ok button{width:auto;background:transparent;color:var(--ok);padding:2px 8px;font-size:13px;animation:none;border:1px solid var(--ok);border-radius:99px}
+#conn{position:fixed;inset-inline:0;bottom:0;z-index:9500;background:#222;color:#ffd166;text-align:center;padding:8px;font-weight:700}
+@keyframes blink{50%{opacity:.55}}
+#alarm{position:fixed;inset:0;z-index:9800;background:#7a0010f2;overflow-y:auto;padding:16px;animation:flash 0.8s infinite}
+@keyframes flash{50%{background:#d90429f2}}
+#alarm h2{color:#fff;text-align:center;font-size:clamp(24px,5vw,40px);margin:8px 0 16px;text-shadow:0 2px 8px #0008}
+.alC{background:#fff;color:#111;border-radius:18px;max-width:760px;margin:0 auto 16px;padding:16px 18px;box-shadow:0 10px 40px #0007;font-size:17px}
+.alC h3{margin:0 0 6px;font-size:24px;color:#b3121f}
+.alC .row{margin:4px 0}.alC .row b{color:#555}
+.alC iframe{width:100%;height:240px;border:0;border-radius:12px;margin:8px 0;background:#eee}
+.alC .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.alC .btns a,.alC .btns button{flex:1 1 150px;text-align:center;padding:12px;border-radius:12px;font-weight:800;font-size:16px;border:2px solid #b3121f;background:#fff;color:#b3121f;cursor:pointer}
+.alC .btns .go{background:#1d9a5b;border-color:#1d9a5b;color:#fff}
+.alC .btns .call{background:#b3121f;color:#fff}
+.gps-ic{display:inline-flex;align-items:center;justify-content:center;width:1.15em;height:1.15em;color:#0a8f92;vertical-align:-0.2em;flex:none}
+.gps-ic svg{width:100%;height:100%;display:block}
+.gps-ic.live{color:#0284c7}
+.gps-ic.live .gps-ring{transform-origin:center;animation:gpsSpin 8s linear infinite}
+@keyframes gpsSpin{to{transform:rotate(360deg)}}
+.tag.info{background:#e0f2fe;color:#0369a1}
+.trk-box{background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:10px 12px;margin-bottom:12px;font-size:13px}
+.trk-tools{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.trk-tools button{flex:1 1 140px;font-size:13px;padding:8px 10px}
+@media(prefers-reduced-motion:reduce){#alarm,.gps-ic.live .gps-ring{animation:none}}
+
+@media(max-width:800px){
+  input,select,textarea{font-size:16px!important}
+  #login{margin:6vh 14px;padding:24px 18px}
+  #app{grid-template-columns:1fr}
+  header{position:sticky;top:0;z-index:30;height:auto;padding:calc(10px + env(safe-area-inset-top,0px)) 12px 10px;gap:10px;box-shadow:0 4px 16px #00000024}
+  .hdr-top{flex-wrap:wrap}
+  .hdr-actions{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .hdr-actions button,.hdr-actions a{padding:6px 10px;font-size:12px;border-radius:8px}
+  #tabs{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;gap:6px;padding-bottom:2px}
+  #tabs::-webkit-scrollbar{display:none}
+  #tabs button{padding:8px 13px;font-size:13px;min-height:38px;flex:0 0 auto;background:#ffffff14}
+  main{padding:16px 12px calc(32px + env(safe-area-inset-bottom,0px))}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .card{padding:14px 12px;border-radius:14px;font-size:13px}
+  .card b{font-size:24px}
+  .tool input[type=search]{min-width:100%}
+  .tool select,.tool button{flex:1 1 auto;min-height:42px}
+  /* Mobile Card-Table Layout */
+  .wrap{background:transparent;border:0;box-shadow:none;overflow:visible}
+  table,tbody{display:block;width:100%;min-width:0}
+  table tr:first-child{display:none}
+  table tr{display:block;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:10px 14px;margin-bottom:12px;box-shadow:var(--sh)}
+  table td{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:7px 0;border-bottom:1px dashed var(--bd);text-align:end;word-break:break-word}
+  table td::before{content:attr(data-label);font-weight:700;color:var(--mut);font-size:12px;text-align:start;flex-shrink:0}
+  table td:last-child{border-bottom:0;padding-top:10px;justify-content:flex-start;flex-wrap:wrap;gap:6px}
+  table td:last-child::before{display:none}
+  table td:last-child button{flex:1 1 auto;min-height:38px;margin:0;padding:6px 10px;font-size:13px}
+  table td[colspan]{justify-content:center;text-align:center;border:0}
+  table td[colspan]::before{display:none}
+}
+</style>
+</head>
+<body>
+<form id="login">
+  <h2>🩺 لوحة تحكم صحتك</h2><p>سجّل دخولك لإدارة العيادة</p>
+  <input id="u" placeholder="اليوزر" autocomplete="username" required>
+  <input id="pw" type="password" placeholder="الرقم السري" autocomplete="current-password" required>
+  <div id="loginErr" style="color:var(--red);font-size:13px;font-weight:700;margin-bottom:10px" hidden></div>
+  <button type="submit" id="loginBtn" class="p">دخول</button>
+  <a class="site" href="/">رجوع لصفحة المريض</a>
+</form>
+
+<div id="app" hidden>
+  <header>
+    <div class="hdr-top">
+      <b>🩺 صحتك</b>
+      <div class="hdr-actions">
+        <a class="site" href="/">↗ الموقع</a>
+        <button id="pass" type="button">🔑 الرقم السري</button>
+        <button id="out" type="button">🚪 خروج</button>
+      </div>
+    </div>
+    <nav id="tabs"></nav>
+  </header>
+  <main id="view"></main>
+</div>
+
+<div id="soundBar" hidden></div>
+<div id="conn" hidden>⚠️ انقطع الاتصال بالسيرفر — مش هتوصلك طلبات الطوارئ لحد ما يرجع</div>
+<div id="alarm" hidden role="alertdialog" aria-live="assertive"><h2>🚨 طلب إسعاف طارئ 🚨</h2><div id="alCards"></div></div>
+<dialog id="dlg"><form method="dialog" id="dlgForm"><h3 id="dlgT"></h3><div id="dlgB"></div><div class="dlg-act"><button class="p" value="ok">حفظ</button><button value="no" formnovalidate>إلغاء</button></div></form></dialog>
+<dialog id="emTrackDlg">
+  <form method="dialog" id="emTrackForm">
+    <h3 id="emTrkT">🚑 تتبع وإرسال الإسعاف</h3>
+    <div id="emTrkInfo" class="trk-box"></div>
+    <label>مرحلة التتبع
+      <select name="stage" id="emTrkStage">
+        <option value="accepted">تم الاستلام وتجهيز الطاقم</option>
+        <option value="en_route">الإسعاف في الطريق للمريض</option>
+        <option value="arrived">وصلت لموقع المريض</option>
+        <option value="resolved">تم الانتهاء</option>
+      </select>
+    </label>
+    <label>رقم الوحدة / سيارة الإسعاف<input name="amb_unit" id="emTrkUnit" placeholder="مثال: إسعاف 104"></label>
+    <label>اسم المسعف / السائق<input name="driver_name" id="emTrkDrv" placeholder="مثال: أ. كريم طارق"></label>
+    <label>موبايل السائق (اختياري)<input name="driver_phone" id="emTrkPh" dir="ltr" placeholder="010..."></label>
+    <label>الوقت المتوقع بالدقائق (اتركه فاضي للحساب التلقائي)<input name="eta_minutes" id="emTrkEta" type="number" min="0" max="600"></label>
+    <div class="trk-tools">
+      <button type="button" class="p" id="emStepBtn">🚑 تحريك خطوة للمريض</button>
+      <button type="button" id="emSimBtn">▶️ محاكاة تحرك تلقائي</button>
+      <button type="button" id="emShareGpsBtn">📡 بث موقعي (GPS)</button>
+    </div>
+    <div class="dlg-act">
+      <button type="submit" class="p">حفظ التحديث</button>
+      <button type="button" id="emTrkClose">إغلاق</button>
+    </div>
+  </form>
+</dialog>
+<div id="msg" hidden></div>
+
+<script>
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(()=>{}));
+}
+const $=s=>document.querySelector(s);
+const API=location.protocol==='file:'?'http://127.0.0.1:8000':'';
+const DAYS=['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
+const TABS={home:'نظرة عامة',emergencies:'🚑 الطوارئ',bookings:'الحجوزات',doctors:'الدكاترة',patients:'المرضى',clinic:'بيانات العيادة'};
+document.querySelectorAll('a.site').forEach(a=>a.href=API+'/');
+if(location.protocol==='file:')fetch(API+'/admin').then(r=>{if(r.ok)location.replace(API+'/admin')}).catch(()=>{});
+let token='',tab='home',data=null,q='',filter='booked';
+try{token=sessionStorage.getItem('admin')||''}catch(e){}
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gpsPin=(cls='')=>`<span class="gps-ic ${cls}" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle class="gps-ring" cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2.5"/><circle cx="12" cy="12" r="5.5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><path d="M12 1.8v2.7M12 19.5v2.7M1.8 12h2.7M19.5 12h2.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>`;
+function say(m){const e=$('#msg');e.textContent=m;e.hidden=false;clearTimeout(say.t);say.t=setTimeout(()=>e.hidden=true,3000)}
+function setToken(v){token=v;try{v?sessionStorage.setItem('admin',v):sessionStorage.removeItem('admin')}catch(e){}}
+async function api(path,body){
+  let res;
+  try{res=await fetch(API+path,{method:body?'POST':'GET',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:body?JSON.stringify(body):undefined})}
+  catch(e){say('السيرفر مش شغال');throw e}
+  const d=await res.json().catch(()=>({}));
+  if(!res.ok){
+    if(res.status===401&&path!=='/api/admin/login'){setToken('');show(false)}
+    say(d.detail==='Not Found'?'السيرفر شغال بنسخة قديمة، اقفله وشغّل start.bat من الفولدر الجديد':typeof d.detail==='string'?d.detail:'راجع البيانات');throw new Error(res.status);
+  }
+  return d;
+}
+function show(on){$('#app').hidden=!on;$('#login').hidden=on;if(!on){EM=[];stopSiren();$('#alarm').hidden=true;flashTitle(false);refreshSound()}}
+async function load(){data=await api('/api/admin/overview');show(true);draw();refreshSound();pollEm()}
+async function act(path,body={}){await api(path,body);await load();say('تم ✅')}
+function ask(title,html){
+  return new Promise(done=>{
+    const d=$('#dlg');$('#dlgT').textContent=title;$('#dlgB').innerHTML=html;d.returnValue='no';
+    d.onclose=()=>done(d.returnValue==='ok'?Object.fromEntries(new FormData($('#dlgForm'))):null);
+    d.showModal();
+  });
+}
+const table=(head,rows)=>`<div class="wrap"><table><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr>${rows.join('')||`<tr><td colspan="${head.length}">لا توجد بيانات</td></tr>`}</table></div>`;
+const match=(...v)=>!q||v.join(' ').toLowerCase().includes(q.toLowerCase());
+const btn=(a,id,label,cls='')=>`<button type="button" class="${cls}" data-a="${a}" data-id="${esc(id)}">${label}</button>`;
+
+
+/* ───────── نظام الطوارئ: متابعة + إنذار صوتي ───────── */
+let EM=[],emSeen=new Set(),emKey='',alKey='',polling=false,failed=0;
+const gmap=e=>`https://www.google.com/maps?q=${+e.lat},${+e.lng}`;
+function ago(t){const m=Math.max(0,Math.round((new Date(data?.now||Date.now())-new Date(t))/60000));return m<1?'دلوقتي':m<60?`من ${m} دقيقة`:`من ${Math.floor(m/60)} ساعة`}
+async function emPost(id,what){await api(`/api/admin/emergencies/${id}/${what}`,{});await pollEm();say('تم ✅')}
+
+let ac=null,siren=null,speakT=null,titleT=null,wake=null;
+const baseTitle=document.title;
+function audioCtx(){
+  if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();ac.onstatechange=()=>{refreshSound();updateAlarm()}}
+  return ac;
+}
+function soundReady(){return !!ac&&ac.state==='running'}
+function refreshSound(){
+  const b=$('#soundBar');if(!token){b.hidden=true;return}
+  b.hidden=false;
+  b.innerHTML=soundReady()?'<span class="ok">🔊 إنذار الطوارئ جاهز <button type="button" data-snd="test">تجربة الصوت</button></span>':'<button type="button" data-snd="on">🔇 صوت إنذار الطوارئ متوقف — اضغط هنا لتفعيله (مرة واحدة)</button>';
+}
+async function unlockSound(){
+  try{await audioCtx().resume()}catch(e){}
+  refreshSound();
+  try{if('Notification' in window&&Notification.permission==='default')Notification.requestPermission()}catch(e){}
+  try{if(navigator.wakeLock&&!wake){wake=await navigator.wakeLock.request('screen');wake.onrelease=()=>wake=null}}catch(e){}
+  updateAlarm();
+}
+['pointerdown','keydown'].forEach(ev=>document.addEventListener(ev,()=>{if(token&&!soundReady())unlockSound()},{passive:true}));
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&token){if(!wake)unlockSound();pollEm()}});
+function startSiren(){
+  if(siren)return;
+  const c=audioCtx();
+  if(c.state!=='running'){c.resume().catch(()=>{});refreshSound();return}
+  const out=c.createGain();out.gain.value=1;
+  const comp=c.createDynamicsCompressor();
+  comp.threshold.value=-34;comp.knee.value=0;comp.ratio.value=20;comp.attack.value=0;comp.release.value=.05;
+  out.connect(comp);comp.connect(c.destination);
+  const lfo=c.createOscillator();lfo.frequency.value=1.1;
+  const voices=[['sawtooth',1050,520,.6],['square',525,260,.4]].map(([type,base,depth,vol])=>{
+    const o=c.createOscillator(),lg=c.createGain(),g=c.createGain();
+    o.type=type;o.frequency.value=base;lg.gain.value=depth;g.gain.value=vol;
+    lfo.connect(lg);lg.connect(o.frequency);o.connect(g);g.connect(out);o.start();return o;
+  });
+  lfo.start();
+  siren={stop(){[lfo,...voices].forEach(o=>{try{o.stop()}catch(e){}});try{out.disconnect()}catch(e){}}};
+  const speak=()=>{try{const u=new SpeechSynthesisUtterance('طوارئ! طلب إسعاف جديد');u.lang='ar-EG';u.volume=1;u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+  setTimeout(()=>siren&&speak(),2500);speakT=setInterval(speak,9000);
+  try{navigator.vibrate&&navigator.vibrate([600,200,600,200,600])}catch(e){}
+}
+function stopSiren(){
+  if(siren){siren.stop();siren=null}
+  clearInterval(speakT);speakT=null;
+  try{speechSynthesis.cancel()}catch(e){}
+}
+function testSiren(){
+  if(siren)return;startSiren();
+  setTimeout(()=>{if(!EM.some(e=>e.status==='new'))stopSiren()},2500);
+}
+function flashTitle(on){
+  if(on&&!titleT){let f=false;titleT=setInterval(()=>document.title=(f=!f)?'🚨 طوارئ جديدة! 🚨':baseTitle,700)}
+  if(!on&&titleT){clearInterval(titleT);titleT=null;document.title=baseTitle}
+}
+function alCard(e){
+  const pos=e.lat!=null,d=.004;
+  const map=pos?`<iframe loading="lazy" title="الموقع" src="https://www.openstreetmap.org/export/embed.html?bbox=${+e.lng-d},${+e.lat-d},${+e.lng+d},${+e.lat+d}&layer=mapnik&marker=${+e.lat},${+e.lng}"></iframe>`:'';
+  return `<div class="alC"><h3>🚑 ${esc(e.name)}</h3>
+  <div class="row"><b>📞 الموبايل:</b> <span dir="ltr">${esc(e.phone)}</span></div>
+  ${e.address?`<div class="row"><b>${gpsPin()} العنوان:</b> ${esc(e.address)}</div>`:''}
+  ${pos?`<div class="row"><b>${gpsPin('live')} الموقع:</b> ${(+e.lat).toFixed(5)}, ${(+e.lng).toFixed(5)}${e.accuracy?` (دقة ~${Math.round(e.accuracy)} م)`:''}</div>`:`<div class="row"><b>${gpsPin()} الموقع:</b> المريض ماحددش GPS، اعتمد على العنوان</div>`}
+  ${e.note?`<div class="row"><b>📝 الحالة:</b> ${esc(e.note)}</div>`:''}
+  <div class="row"><b>🕒</b> ${esc(e.created_at.replace('T',' '))} (${ago(e.created_at)})</div>
+  ${map}
+  <div class="btns"><a class="call" href="tel:${esc(e.phone)}">📞 اتصل بالمريض</a>${pos?`<a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${+e.lat},${+e.lng}">🧭 اتجاهات</a>`:''}<button type="button" class="go" data-a="emAck" data-id="${e.id}">✅ استلمت الطلب</button><button type="button" data-a="emAckTrack" data-id="${e.id}">🚑 استلام وتتبع</button></div></div>`;
+}
+function notifyNew(e){
+  try{if('Notification' in window&&Notification.permission==='granted')new Notification('🚨 طلب إسعاف: '+e.name,{body:(e.address||'')+' — '+e.phone,tag:'em'+e.id,requireInteraction:true})}catch(x){}
+}
+function updateAlarm(){
+  const fresh=EM.filter(e=>e.status==='new'),box=$('#alarm');
+  if(fresh.length&&token){
+    const key=fresh.map(e=>[e.id,e.name,e.phone,e.address,e.lat,e.lng,e.note].join('~')).join('|')+Math.floor(Date.now()/60000);
+    if(key!==alKey||box.hidden){alKey=key;$('#alCards').innerHTML=fresh.map(alCard).join('')}
+    box.hidden=false;startSiren();flashTitle(true);
+    fresh.filter(e=>!emSeen.has(e.id)).forEach(notifyNew);
+  }else{box.hidden=true;alKey='';stopSiren();flashTitle(false)}
+  fresh.forEach(e=>emSeen.add(e.id));
+  drawTabs();
+  const key=JSON.stringify(EM)+Math.floor(Date.now()/60000)+tab;
+  if(key!==emKey){emKey=key;if((tab==='emergencies'||tab==='home')&&data&&!$('#dlg').open)$('#body').innerHTML=VIEWS[tab]()}
+}
+async function pollEm(){
+  if(!token||polling)return;
+  polling=true;
+  try{
+    const res=await fetch(API+'/api/admin/emergencies',{headers:{Authorization:'Bearer '+token}});
+    if(res.status===401){setToken('');show(false);EM=[];updateAlarm();refreshSound();return}
+    if(!res.ok)throw new Error(res.status);
+    const d=await res.json();EM=d.items;
+    if(data)data.now=d.now;
+    failed=0;$('#conn').hidden=true;updateAlarm();
+  }catch(e){if(++failed>=2)$('#conn').hidden=false}
+  finally{polling=false}
+}
+// المؤقت جوه Worker عشان المتصفح مايبطّأوش لما التاب يبقى في الخلفية
+(function(){
+  const tick=()=>pollEm();
+  try{const w=new Worker(URL.createObjectURL(new Blob(['setInterval(()=>postMessage(1),3000)'],{type:'text/javascript'})));w.onmessage=tick}
+  catch(e){setInterval(tick,3000)}
+})();
+
+const VIEWS={
+  home(){
+    const b=data.bookings.filter(x=>x.status==='booked'),today=data.now.slice(0,10);
+    return `<div class="cards">${[['حجوزات النهارده',b.filter(x=>x.date===today).length],['حجوزات قادمة',b.filter(x=>x.date+'T'+x.time>data.now).length],['حجوزات ملغية',data.bookings.length-b.length],['المرضى',data.patients.length],['الدكاترة المتاحين',data.doctors.filter(d=>d.active).length],['🚑 طوارئ شغالة',EM.filter(e=>e.status!=='resolved').length],['إجمالي الكشوفات (ج.م)',b.reduce((s,x)=>s+x.price,0)]].map(([n,v])=>`<div class="card">${n}<b>${v}</b></div>`).join('')}</div>`;
+  },
+  emergencies(){
+    const st={
+      pending:'<span class="tag no">جديد 🚨</span>',
+      accepted:'<span class="tag warn">تم الاستلام</span>',
+      en_route:'<span class="tag info">في الطريق 🚑</span>',
+      arrived:'<span class="tag">وصلت للموقع</span>',
+      resolved:'<span class="tag">منتهي</span>'
+    };
+    const stageOf=e=>e.stage||(e.status==='resolved'?'resolved':e.status==='ack'?'accepted':'pending');
+    return table(['الوقت','الاسم','الموبايل','العنوان','الموقع','الحالة والتتبع','تحكم'],EM.map(e=>{
+      const sg=stageOf(e);
+      const trkSub=[e.amb_unit,e.eta_minutes!=null&&sg==='en_route'?`~${e.eta_minutes} د`:'',e.distance_km!=null?`${e.distance_km} كم`:''].filter(Boolean).join(' · ');
+      return `<tr class="${e.status==='resolved'?'off':''}"><td data-label="الوقت">${esc(e.created_at.replace('T',' '))}<br><small>${ago(e.created_at)}</small></td><td data-label="الاسم">${esc(e.name)}${e.note?`<br><small>${esc(e.note)}</small>`:''}</td><td data-label="الموبايل" dir="ltr"><a href="tel:${esc(e.phone)}">${esc(e.phone)}</a></td><td data-label="العنوان">${esc(e.address)||'—'}</td><td data-label="الموقع">${e.lat!=null?`<a target="_blank" rel="noopener" href="${gmap(e)}">${gpsPin('live')} الخريطة</a>`:'—'}</td><td data-label="الحالة والتتبع">${st[sg]||st.pending}${trkSub?`<br><small>${esc(trkSub)}</small>`:''}</td><td>${e.status==='new'?btn('emAck',e.id,'استلمت','p'):''}${e.status!=='resolved'?btn('emTrack',e.id,'🚑 تتبع/تحريك'):''}${e.status!=='resolved'?btn('emDone',e.id,'تم الانتهاء'):''}${btn('emDel',e.id,'مسح','x')}</td></tr>`;
+    }));
+  },
+  bookings(){
+    return table(['الميعاد','المريض','الموبايل','الدكتور','الكشف','الدفع','الحالة','تحكم'],data.bookings.filter(b=>(filter==='all'||b.status===filter)&&match(b.patient,b.phone,b.doctor,b.specialty,b.date)).map(b=>`<tr class="${b.status==='booked'?'':'off'}"><td data-label="الميعاد">${b.date} — ${b.time}</td><td data-label="المريض">${esc(b.patient)}</td><td data-label="الموبايل" dir="ltr">${esc(b.phone)}</td><td data-label="الدكتور">${esc(b.doctor)} <small>(${esc(b.specialty)})</small></td><td data-label="الكشف">${b.price} ج.م</td><td data-label="الدفع">${esc(b.payment_method)}</td><td data-label="الحالة">${b.status==='booked'?'<span class="tag">مؤكد</span>':'<span class="tag no">ملغي</span>'}</td><td>${b.status==='booked'?btn('move',b.id,'تغيير الميعاد')+btn('cancel',b.id,'إلغاء','x'):''}${btn('delBooking',b.id,'مسح','x')}</td></tr>`));
+  },
+  doctors(){
+    return table(['الاسم','التخصص','الكشف','المكان','المواعيد اليومية','الحالة','تحكم'],data.doctors.filter(d=>match(d.name,d.specialty,d.location)).map(d=>`<tr class="${d.active?'':'off'}"><td data-label="الاسم">${esc(d.name)}</td><td data-label="التخصص">${esc(d.specialty)}</td><td data-label="الكشف">${d.fee} ج.م</td><td data-label="المكان">${esc(d.location)}</td><td data-label="المواعيد" dir="ltr">${d.daily_times.join(', ')}</td><td data-label="الحالة">${d.active?'<span class="tag">متاح</span>':'<span class="tag no">موقوف</span>'}</td><td>${btn('editDoctor',d.id,'تعديل')}${btn('toggle',d.id,d.active?'إيقاف':'تشغيل',d.active?'x':'')}</td></tr>`));
+  },
+  patients(){
+    return table(['الاسم','الإيميل','الموبايل','الموقع','عدد الحجوزات','تاريخ التسجيل','تحكم'],data.patients.filter(p=>match(p.name,p.email,p.phone)).map(p=>`<tr><td data-label="الاسم">${esc(p.name)}</td><td data-label="الإيميل">${esc(p.email)}</td><td data-label="الموبايل" dir="ltr">${esc(p.phone)}</td><td data-label="الموقع">${p.lat!=null?`<a target="_blank" rel="noopener" href="https://www.google.com/maps?q=${+p.lat},${+p.lng}">${gpsPin('live')} ${esc(p.city||'خريطة')}</a>`:(esc(p.city)||'—')}</td><td data-label="الحجوزات">${p.bookings}</td><td data-label="التسجيل">${esc(p.created_at.slice(0,10))}</td><td>${btn('bookFor',p.id,'احجزله')}${btn('resetPass',p.id,'رقم سري جديد')}${btn('delPatient',p.id,'مسح','x')}</td></tr>`));
+  },
+  clinic(){
+    const c=data.clinic,f=(k,l,type='text')=>`<label>${l}<input name="${k}" type="${type}" value="${esc(c[k])}"></label>`;
+    return `<form id="clinicForm" class="card form">${f('name','اسم العيادة')}${f('address','العنوان')}${f('working_hours','مواعيد العمل (النص اللي بيظهر للمريض)')}${f('cancellation_policy','سياسة الإلغاء (النص)')}${f('cancel_hours','أقل مدة للإلغاء بالساعات','number')}
+    <label>أيام الإجازة</label><p>${DAYS.map(d=>`<span><input type="checkbox" name="day" value="${d}" ${(c.closed_days||[]).includes(d)?'checked':''}> ${d}</span>`).join('')}</p>
+    <label>الأسئلة الشائعة (كل سطر: السؤال | الإجابة)<textarea name="faqs" rows="6">${esc((c.faqs||[]).map(x=>x.question+' | '+x.answer).join('\n'))}</textarea></label><button class="p" style="width:100%;min-height:44px">حفظ التعديلات</button></form>`;
+  }
+};
+
+function tools(){
+  if(tab==='home'||tab==='clinic'||tab==='emergencies')return '';
+  return `<div class="tool"><input type="search" id="q" placeholder="🔍 ابحث بالاسم أو الموبايل..." value="${esc(q)}">${tab==='bookings'?`<select id="filter">${[['booked','المؤكدة'],['cancelled','الملغية'],['all','الكل']].map(([v,l])=>`<option value="${v}" ${v===filter?'selected':''}>${l}</option>`).join('')}</select>`:''}${tab==='doctors'?'<button type="button" class="p" data-a="addDoctor">+ دكتور جديد</button>':''}</div>`;
+}
+function drawTabs(){
+  const n=EM.filter(e=>e.status==='new').length;
+  $('#tabs').innerHTML=Object.entries(TABS).map(([k,v])=>`<button type="button" data-tab="${k}" class="${k===tab?'on':''}">${v}${k==='emergencies'&&n?`<span class="badge">${n}</span>`:''}</button>`).join('');
+}
+function draw(){
+  drawTabs();
+  $('#view').innerHTML=`<h1 class="title">${TABS[tab]}</h1>`+tools()+`<div id="body">${VIEWS[tab]()}</div>`;
+  const s=$('#q');if(s)s.oninput=()=>{q=s.value;$('#body').innerHTML=VIEWS[tab]()};
+  const f=$('#filter');if(f)f.onchange=()=>{filter=f.value;$('#body').innerHTML=VIEWS[tab]()};
+  const c=$('#clinicForm');
+  if(c)c.onsubmit=e=>{
+    e.preventDefault();const fd=new FormData(c),o=Object.fromEntries(fd);
+    act('/api/admin/clinic',{...o,cancel_hours:+o.cancel_hours,closed_days:fd.getAll('day'),faqs:o.faqs.split('\n').filter(l=>l.includes('|')).map(l=>{const i=l.indexOf('|');return{question:l.slice(0,i).trim(),answer:l.slice(i+1).trim()}})});
+  };
+}
+
+async function freeSlots(doctorId){const r=await api('/api/data');const d=r.doctors.find(x=>x.id===doctorId);return d?d.available_slots:[]}
+const slotSelect=slots=>`<label>الميعاد<select name="slot" required>${slots.map(s=>`<option value="${s.date}|${s.time}">${s.day} ${s.date} - ${s.time}</option>`).join('')}</select></label>`;
+
+async function doctorForm(d){
+  const specs=[...new Set(data.doctors.map(x=>x.specialty))];
+  const f=(k,l,v,extra='')=>`<label>${l}<input name="${k}" value="${esc(v)}" ${extra}></label>`;
+  const o=await ask(d?'تعديل دكتور':'دكتور جديد',
+    f('name','الاسم',d?.name??'د. ','required')+f('name_en','الاسم بالإنجليزي (اختياري)',d?.name_en??'')+
+    f('specialty','التخصص',d?.specialty??'','required list="specs"')+`<datalist id="specs">${specs.map(s=>`<option value="${esc(s)}">`).join('')}</datalist>`+
+    f('fee','سعر الكشف',d?.fee??300,'type="number" min="0" required')+f('location','المكان',d?.location??'الإسكندرية - ','required list="cityopts"')+`<datalist id="cityopts">${[...new Set(data.doctors.map(x=>x.location.split(' - ')[0]))].map(c=>`<option value="${esc(c)} - ">`).join('')}</datalist>`+
+    f('times','المواعيد اليومية (مثال: 10:30, 14:00)',d?d.daily_times.join(', '):'10:00, 14:00','required dir="ltr"'));
+  if(!o)return;
+  const {times,...rest}=o;
+  await act('/api/admin/doctors'+(d?'/'+d.id:''),{...rest,fee:+o.fee,daily_times:times.split(/[,،]/).map(x=>x.trim()).filter(Boolean),active:d?!!d.active:true});
+}
+
+const ACTIONS={
+  async cancel(id){if(confirm('تلغي الحجز ده؟'))await act(`/api/admin/bookings/${id}/cancel`)},
+  async delBooking(id){if(confirm('تمسح الحجز نهائياً؟'))await act(`/api/admin/bookings/${id}/delete`)},
+  async move(id){
+    const b=data.bookings.find(x=>x.id==id),slots=await freeSlots(b.doctor_id);
+    if(!slots.length)return say('مفيش مواعيد فاضية للدكتور ده');
+    const o=await ask('تغيير ميعاد '+b.patient,slotSelect(slots));
+    if(o){const[date,time]=o.slot.split('|');await act(`/api/admin/bookings/${id}/move`,{date,time})}
+  },
+  async addDoctor(){await doctorForm()},
+  async editDoctor(id){await doctorForm(data.doctors.find(x=>x.id===id))},
+  async toggle(id){
+    const d=data.doctors.find(x=>x.id===id);
+    if(d.active&&!confirm('إيقاف الدكتور هيلغي حجوزاته القادمة. متأكد؟'))return;
+    await act('/api/admin/doctors/'+id,{...d,active:!d.active});
+  },
+  async bookFor(id){
+    const first=await ask('اختار الدكتور',`<label>الدكتور<select name="doctor">${data.doctors.filter(d=>d.active).map(d=>`<option value="${esc(d.id)}">${esc(d.name)} - ${esc(d.specialty)}</option>`).join('')}</select></label>`);
+    if(!first)return;
+    const slots=await freeSlots(first.doctor);
+    if(!slots.length)return say('مفيش مواعيد فاضية');
+    const o=await ask('اختار الميعاد',slotSelect(slots));
+    if(o){const[date,time]=o.slot.split('|');await act('/api/admin/bookings',{patient_id:+id,doctor_id:first.doctor,date,time})}
+  },
+  async resetPass(id){const o=await ask('رقم سري جديد للمريض','<label>الرقم السري<input name="password" minlength="6" required></label>');if(o)await act(`/api/admin/patients/${id}/password`,o)},
+  async emAck(id){await emPost(id,'ack')},
+  async emAckTrack(id){await emPost(id,'ack');openEmTrack(id)},
+  async emTrack(id){openEmTrack(id)},
+  async emDone(id){await emPost(id,'resolve')},
+  async emDel(id){if(confirm('تمسح الطلب نهائياً؟'))await emPost(id,'delete')},
+  async delPatient(id){if(confirm('تمسح المريض وكل حجوزاته نهائياً؟'))await act(`/api/admin/patients/${id}/delete`)}
+};
+
+let trkId=null,simTimer=null,gpsWatch=null;
+function stopLiveTrackers(){
+  clearInterval(simTimer);simTimer=null;
+  if(gpsWatch!=null&&navigator.geolocation){navigator.geolocation.clearWatch(gpsWatch);gpsWatch=null}
+  if($('#emSimBtn'))$('#emSimBtn').textContent='▶️ محاكاة تحرك تلقائي';
+  if($('#emShareGpsBtn'))$('#emShareGpsBtn').textContent='📡 بث موقعي (GPS)';
+}
+function paintEmTrackInfo(e){
+  if(!e)return;
+  const dist=e.distance_km!=null?`${e.distance_km} كم`:'—';
+  const eta=e.eta_minutes!=null?`${e.eta_minutes} دقيقة`:'—';
+  const amb=e.amb_lat!=null?`${(+e.amb_lat).toFixed(5)}, ${(+e.amb_lng).toFixed(5)}`:'لسه ماتحددش';
+  $('#emTrkInfo').innerHTML=`<b>المريض:</b> ${esc(e.name)} (${esc(e.phone)})<br><b>المسافة:</b> ${dist} · <b>الوصول المتوقع:</b> ${eta}<br><b>موقع الإسعاف:</b> <span dir="ltr">${amb}</span>`;
+  $('#emTrkStage').value=e.stage==='pending'?'accepted':(e.stage||'accepted');
+  $('#emTrkUnit').value=e.amb_unit||'';
+  $('#emTrkDrv').value=e.driver_name||'';
+  $('#emTrkPh').value=e.driver_phone||'';
+  $('#emTrkEta').value=e.eta_minutes!=null?e.eta_minutes:'';
+}
+function openEmTrack(id){
+  const e=EM.find(x=>x.id==id);
+  if(!e)return say('الطلب غير موجود');
+  stopLiveTrackers();
+  trkId=e.id;
+  $('#emTrkT').textContent='🚑 تتبع وإرسال الإسعاف — '+e.name;
+  paintEmTrackInfo(e);
+  $('#emTrackDlg').showModal();
+}
+$('#emTrkClose').onclick=()=>{stopLiveTrackers();$('#emTrackDlg').close()};
+$('#emTrackDlg').addEventListener('close',stopLiveTrackers);
+$('#emTrackForm').onsubmit=async ev=>{
+  ev.preventDefault();
+  if(!trkId)return;
+  const etaRaw=$('#emTrkEta').value.trim();
+  const res=await api(`/api/admin/emergencies/${trkId}/track`,{
+    stage:$('#emTrkStage').value,
+    amb_unit:$('#emTrkUnit').value,
+    driver_name:$('#emTrkDrv').value,
+    driver_phone:$('#emTrkPh').value,
+    eta_minutes:etaRaw===''?null:+etaRaw
+  });
+  paintEmTrackInfo(res.item);
+  await pollEm();
+  say('تم تحديث بيانات التتبع ✅');
+};
+$('#emStepBtn').onclick=async()=>{
+  if(!trkId)return;
+  const res=await api(`/api/admin/emergencies/${trkId}/dispatch`,{});
+  paintEmTrackInfo(res.item);
+  await pollEm();
+  if(res.item.stage==='arrived')say('🚑 وصلت سيارة الإسعاف للمريض!');
+  else say('🚑 تم تحريك الإسعاف خطوة');
+};
+$('#emSimBtn').onclick=()=>{
+  if(!trkId)return;
+  if(simTimer){clearInterval(simTimer);simTimer=null;$('#emSimBtn').textContent='▶️ محاكاة تحرك تلقائي';return}
+  $('#emSimBtn').textContent='⏹ إيقاف المحاكاة';
+  const step=async()=>{
+    try{
+      const res=await api(`/api/admin/emergencies/${trkId}/dispatch`,{});
+      paintEmTrackInfo(res.item);
+      await pollEm();
+      if(res.item.stage==='arrived'||res.item.status==='resolved'){
+        clearInterval(simTimer);simTimer=null;$('#emSimBtn').textContent='▶️ محاكاة تحرك تلقائي';
+        say('🚑 وصلت سيارة الإسعاف لموقع المريض!');
+      }
+    }catch(e){clearInterval(simTimer);simTimer=null;$('#emSimBtn').textContent='▶️ محاكاة تحرك تلقائي'}
+  };
+  step();
+  simTimer=setInterval(step,2500);
+};
+$('#emShareGpsBtn').onclick=()=>{
+  if(!trkId||!navigator.geolocation)return say('المتصفح لا يدعم GPS');
+  if(gpsWatch!=null){navigator.geolocation.clearWatch(gpsWatch);gpsWatch=null;$('#emShareGpsBtn').textContent='📡 بث موقعي (GPS)';return}
+  $('#emShareGpsBtn').textContent='⏹ إيقاف بث GPS';
+  gpsWatch=navigator.geolocation.watchPosition(async p=>{
+    try{
+      const res=await api(`/api/admin/emergencies/${trkId}/track`,{
+        stage:$('#emTrkStage').value==='accepted'?'en_route':$('#emTrkStage').value,
+        amb_lat:p.coords.latitude,
+        amb_lng:p.coords.longitude,
+        amb_unit:$('#emTrkUnit').value,
+        driver_name:$('#emTrkDrv').value,
+        driver_phone:$('#emTrkPh').value
+      });
+      paintEmTrackInfo(res.item);
+      await pollEm();
+    }catch(e){}
+  },()=>{stopLiveTrackers();say('تعذر قراءة GPS من الجهاز')},{enableHighAccuracy:true,maximumAge:2000});
+};
+
+document.addEventListener('click',e=>{
+  const sn=e.target.closest('[data-snd]');if(sn){sn.dataset.snd==='test'?(unlockSound().then(testSiren)):unlockSound();return}
+  const t=e.target.closest('[data-tab]');if(t){tab=t.dataset.tab;q='';load().catch(()=>{});return}
+  const a=e.target.closest('[data-a]');if(a)ACTIONS[a.dataset.a](a.dataset.id).catch(()=>{});
+});
+$('#login').onsubmit=async e=>{
+  e.preventDefault();
+  const errEl=$('#loginErr'),btnEl=$('#loginBtn');
+  errEl.hidden=true;btnEl.disabled=true;btnEl.textContent='جاري الدخول...';
+  try{
+    const r=await api('/api/admin/login',{username:$('#u').value,password:$('#pw').value});
+    setToken(r.token);$('#pw').value='';await load();
+  }catch(err){
+    errEl.textContent=$('#msg').textContent||'تأكد من اليوزر والرقم السري';
+    errEl.hidden=false;
+  }finally{
+    btnEl.disabled=false;btnEl.textContent='دخول';
+  }
+};
+$('#out').onclick=async()=>{await api('/api/admin/logout',{}).catch(()=>{});setToken('');EM=[];updateAlarm();refreshSound();show(false)};
+$('#pass').onclick=async()=>{const o=await ask('تغيير الرقم السري','<label>الرقم السري الجديد<input type="password" name="password" minlength="4" required></label>');if(o){await api('/api/admin/password',o);say('اتغير ✅')}};
+if(token)load().catch(()=>{});
+</script>
+</body>
+</html>
